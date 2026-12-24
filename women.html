@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StyleCart - Women's Section</title>
+  <link rel="stylesheet" href="women.css">
+</head>
+<body>
+
+  <section class="section">
+    <h2>Women's Collection</h2>
+    <div class="products">
+      <!-- Card 1: Saree -->
+      <div class="card">
+        <img src="images/w1.jpg" alt="Saree">
+        <h3>Saree</h3>
+        <p class="price">₹1299</p>
+        <button onclick="addToCart('Saree')">Add to Cart</button>
+      </div>
+      <!-- Card 2: Kurta -->
+      <div class="card">
+        <img src="images/w2.jpg" alt="Kurta">
+        <h3>Kurta</h3>
+        <p class="price">₹899</p>
+        <button onclick="addToCart('Kurta')">Add to Cart</button>
+      </div>
+      <!-- Card 3: Top -->
+      <div class="card">
+        <img src="images/w3.jpg" alt="Top">
+        <h3>Top</h3>
+        <p class="price">₹599</p>
+        <button onclick="addToCart('Top')">Add to Cart</button>
+      </div>
+      <!-- Card 4: Long Dress -->
+      <div class="card">
+        <img src="images/w4.jpg" alt="Long Dress">
+        <h3>Long Dress</h3>
+        <p class="price">₹1499</p>
+        <button onclick="addToCart('Long Dress')">Add to Cart</button>
+      </div>
+      <!-- Card 5: Plazzo -->
+      <div class="card">
+        <img src="images/w5.jpg" alt="Plazzo">
+        <h3>Plazzo</h3>
+        <p class="price">₹799</p>
+        <button onclick="addToCart('Plazzo')">Add to Cart</button>
+      </div>
+      <!-- Card 6: Shararas -->
+      <div class="card">
+        <img src="images/w6.jpg" alt="Shararas">
+        <h3>Shararas</h3>
+        <p class="price">₹999</p>
+        <button onclick="addToCart('Shararas')">Add to Cart</button>
+      </div>
+      <!-- Card 7: Salwar -->
+      <div class="card">
+        <img src="images/w7.jpg" alt="Salwar">
+        <h3>Salwar</h3>
+        <p class="price">₹699</p>
+        <button onclick="addToCart('Salwar')">Add to Cart</button>
+      </div>
+      <!-- Card 8: Trouser -->
+      <div class="card">
+        <img src="images/w8.jpg" alt="Trouser">
+        <h3>Trouser</h3>
+        <p class="price">₹899</p>
+        <button onclick="addToCart('Trouser')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function addToCart(productName) {
+      alert(productName + ' added to cart!');
+    }
+  </script>
+
+</body>
+</html>

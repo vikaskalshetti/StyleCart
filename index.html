@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StyleCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo-section">
+                <h1 class="brand-name">StyleCart</h1>
+            </div>
+            
+            <div class="nav-left">
+                <div class="dropdown">
+                    <a href="mens.html" class="nav-link dropdown-toggle">Men</a>
+                    <div class="dropdown-menu">
+                        <a href="mens.html" class="dropdown-item">All Men's Clothing</a>
+                        <a href="mens.html" class="dropdown-item">T-Shirts</a>
+                        <a href="mens.html" class="dropdown-item">Formal Shirts</a>
+                        <a href="mens.html" class="dropdown-item">Kurtas</a>
+                        <a href="mens.html" class="dropdown-item">Blazers</a>
+                        <a href="mens.html" class="dropdown-item">Jeans</a>
+                        <a href="mens.html" class="dropdown-item">Trousers</a>
+                        <a href="mens.html" class="dropdown-item">Cargos</a>
+                        <a href="mens.html" class="dropdown-item">Pajamas</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="women.html" class="nav-link dropdown-toggle">Women</a>
+                    <div class="dropdown-menu">
+                        <a href="women.html" class="dropdown-item">All Women's Clothing</a>
+                        <a href="women.html" class="dropdown-item">T-Shirts</a>
+                        <a href="women.html" class="dropdown-item">Dresses</a>
+                        <a href="women.html" class="dropdown-item">Kurtas</a>
+                        <a href="women.html" class="dropdown-item">Blazers</a>
+                        <a href="women.html" class="dropdown-item">Jeans</a>
+                        <a href="women.html" class="dropdown-item">Trousers</a>
+                        <a href="women.html" class="dropdown-item">Cargos</a>
+                        <a href="women.html" class="dropdown-item">Pajamas</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="kids.html" class="nav-link dropdown-toggle">Kids</a>
+                    <div class="dropdown-menu">
+                        <a href="kids.html" class="dropdown-item">All Kids' Clothing</a>
+                        <a href="kids.html" class="dropdown-item">T-Shirts</a>
+                        <a href="kids.html" class="dropdown-item">Dresses</a>
+                        <a href="kids.html" class="dropdown-item">Jeans</a>
+                        <a href="kids.html" class="dropdown-item">Shorts</a>
+                        <a href="kids.html" class="dropdown-item">Skirts</a>
+                        <a href="kids.html" class="dropdown-item">Jackets</a>
+                        <a href="kids.html" class="dropdown-item">Pajamas</a>
+                        <a href="kids.html" class="dropdown-item">Shoes</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search for products..." />
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="user-actions">
+                <a href="#login" class="action-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <span>Login</span>
+                </a>
+                <a href="" class="action-btn cart-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span>My Cart</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="nav-menu">
+                <li><a href="mens.html" class="nav-link">Men</a></li>
+                <li><a href="women.html" class="nav-link">Women</a></li>
+                <li><a href="kids.html" class="nav-link">Kids</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <!-- <h1>Welcome to StyleCart</h1>
+            <p>Your one-stop shop for the latest fashion trends.</p>
+            <a href="#collections" class="cta-button">Shop Now</a> -->
+        </div>
+        <div class="slideshow-container">
+          <div class="slides fade">
+            <img src="images/img1.jpg" alt="Slide 1" />
+          </div>
+          <div class="slides fade">
+            <img src="images/img2.jpg" alt="Slide 2" />
+          </div>
+          <div class="slides fade">
+            <img src="images/img3.png" alt="Slide 3" />
+          </div>
+        </div>
+    </section>
+
+    </section>
+
+    <section id="categories" class="categories-section">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="images/img4.webp" alt="Men's Fashion">
+                <div class="category-info">
+                    <h3>Men</h3>
+                    <a href="mens.html">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/w1.jpg" alt="Women's Fashion">
+                <div class="category-info">
+                    <h3>Women</h3>
+                    <a href="women.html">Shop Now</a>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/kids1.jpg" alt="Kids' Fashion">
+                <div class="category-info">
+                    <h3>Kids</h3>
+                    <a href="kids.html">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collections">
+        <h2 id = "Arrival">New Arrivals</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="images/img5.webp" alt="Outfit 1">
+                <p>Formal Shirt</p>
+            </div>
+            <div class="product">
+                <img src="images/w2.jpg" alt="Outfit 2">
+                <p>Trendy Top</p>
+            </div>
+            <div class="product">
+                <img src="images/t2.webp" alt="Outfit 3">
+                <p>Kid's Dress</p>
+            </div>
+             <div class="product">
+                <img src="images/img6.webp" alt="Outfit 4">
+                <p>Kurta</p>
+            </div>
+            <div class="product">
+                <img src="images/img7.webp" alt="Outfit 5">
+                <p>Casual Shirt</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="brands" class="brands-section">
+        <h2 class="section-title">Shop by Brand</h2>
+        <div class="brand-grid">
+            <div class="brand-logo">
+                <h3>Raymond</h3>
+            </div>
+            <div class="brand-logo">
+                <h3>Levi's</h3>
+            </div>
+            <div class="brand-logo">
+                <h3>Manyavar</h3>
+            </div>
+            <div class="brand-logo">
+                <h3>Ritu Kumar</h3>
+            </div>
+            <div class="brand-logo">
+                <h3>Adidas India</h3>
+            </div>
+        </div>
+    </section>
+
+<section class="about-section">
+    <h2>About Us</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Welcome to StyleCart – Fashion for Everyone!</h3>
+        <p>
+          StyleCart is more than just an online store – it's a fashion destination where style meets simplicity. 
+          Our goal is to help people of all ages find the perfect outfit for every moment, whether it's a casual day out, a business meeting, or a festive celebration.
+        </p>
+        <p>
+          With handpicked collections for <strong>Men</strong>, <strong>Women</strong>, and <strong>Kids</strong>, 
+          we blend comfort, quality, and affordability in every piece. We stay ahead of trends, so you can stay ahead in fashion.
+        </p>
+        <p>
+          From our first click to your doorstep, we're committed to exceptional service, fast delivery, and customer happiness.
+          Join the StyleCart community and express your style – effortlessly.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="images/About StyleCart.png" alt="StyleCart Fashion">
+      </div>
+    </div>
+  </section>
+
+
+    <section class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Email:</strong> support@stylecart.com</p>
+        <p><strong>Phone:</strong> +91 1800 xxx xxx</p>
+        <p><strong>Address:</strong> 123 Fashion Street, New York, NY 10001</p>
+        <p>Have questions, suggestions, or just want to say hi? We'd love to hear from you!</p>
+      </div>
+      <div class="contact-form">
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+    <footer>
+        <p>&copy; 2025 StyleCart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
