@@ -1,6 +1,6 @@
 # StyleCart
 
- StyleCart is a static fashion storefront for browsing clothing for men, women, and kids. It is a front-end demo built with HTML, CSS, and JavaScript — no build step or server is required.
+   StyleCart is a static fashion storefront for browsing clothing for men, women, and kids. It is a front-end demo built with HTML, CSS, and JavaScript — no build step or server is required.
 
 ## Features
 
